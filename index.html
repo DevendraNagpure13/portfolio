@@ -67,7 +67,7 @@
             grid-template-columns:
                 160px
                 1fr
-                180px;
+                160px;
 
             align-items: center;
 
@@ -141,64 +141,6 @@
         }
 
 
-        /* -------------------------
-           RIGHT: BUTTONS
-           ------------------------- */
-
-        .profile-right {
-
-            text-align: right;
-        }
-
-
-        .profile-button {
-
-            display: block;
-
-            width: fit-content;
-
-            margin-left: auto;
-
-            margin-bottom: 12px;
-
-            padding: 10px 18px;
-
-            border-radius: 6px;
-
-            text-decoration: none;
-
-            font-weight: bold;
-
-            font-size: 14px;
-
-            transition: 0.2s;
-        }
-
-
-        .linkedin-button {
-
-            background: white;
-
-            color: #2563eb;
-        }
-
-
-        .certification-button {
-
-            background: #2563eb;
-
-            color: white;
-        }
-
-
-        .profile-button:hover {
-
-            opacity: 0.82;
-
-            transform: translateY(-1px);
-        }
-
-
         /* =====================================================
            NAVIGATION
            ===================================================== */
@@ -225,9 +167,55 @@
 
             display: flex;
 
-            justify-content: center;
+            justify-content: space-between;
+
+            align-items: center;
+
+            gap: 15px;
 
             padding: 12px 20px;
+        }
+
+
+        .nav-links {
+
+            display: flex;
+
+            gap: 10px;
+        }
+
+
+        .nav-button {
+
+            padding: 7px 14px;
+
+            border-radius: 6px;
+
+            font-size: 13px;
+
+            transition: 0.2s;
+        }
+
+
+        nav a.linkedin-button {
+
+            background: #eef2ff;
+
+            color: #2563eb;
+        }
+
+
+        nav a.certification-button {
+
+            background: #2563eb;
+
+            color: white;
+        }
+
+
+        nav a.nav-button:hover {
+
+            opacity: 0.82;
         }
 
 
@@ -505,6 +493,58 @@
         }
 
 
+        .footer-connect {
+
+            font-weight: bold;
+
+            color: white;
+
+            margin-bottom: 8px;
+        }
+
+
+        .footer-links {
+
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+
+            margin-bottom: 20px;
+        }
+
+
+        .footer-links a {
+
+            color: #d1d5db;
+
+            text-decoration: none;
+
+            padding: 7px 14px;
+
+            border: 1px solid #4b5563;
+
+            border-radius: 6px;
+
+            font-size: 14px;
+
+            transition: 0.2s;
+        }
+
+
+        .footer-links a:hover {
+
+            color: white;
+
+            border-color: #2563eb;
+
+            background: #2563eb;
+        }
+
+
         /* =====================================================
            MOBILE
            ===================================================== */
@@ -525,8 +565,7 @@
 
 
             .profile-left,
-            .profile-center,
-            .profile-right {
+            .profile-center {
 
                 text-align: center;
             }
@@ -541,18 +580,6 @@
             .profile-center {
 
                 order: 2;
-            }
-
-
-            .profile-right {
-
-                order: 3;
-            }
-
-
-            .profile-button {
-
-                margin: 0 auto 12px auto;
             }
 
 
@@ -609,6 +636,22 @@
                 height: auto;
 
                 max-height: 400px;
+            }
+
+
+            /* Nav */
+
+            .nav-container {
+
+                padding: 10px 14px;
+            }
+
+
+            .nav-button {
+
+                padding: 6px 10px;
+
+                font-size: 12px;
             }
 
 
@@ -676,36 +719,6 @@
         </div>
 
 
-
-        <!-- RIGHT -->
-
-        <div class="profile-right">
-
-
-            <!-- LINKEDIN -->
-
-            <a href="https://www.linkedin.com/in/devendranagpure/"
-               target="_blank"
-               class="profile-button linkedin-button">
-
-                LinkedIn
-
-            </a>
-
-
-            <!-- CERTIFICATIONS -->
-
-            <a href="https://devendranagpure13.github.io/certifications/"
-               target="_blank"
-               class="profile-button certification-button">
-
-                Certifications
-
-            </a>
-
-        </div>
-
-
     </div>
 
 </header>
@@ -725,6 +738,28 @@
             Selected Work
 
         </a>
+
+
+        <div class="nav-links">
+
+            <a href="https://www.linkedin.com/in/devendranagpure/"
+               target="_blank"
+               class="nav-button linkedin-button">
+
+                LinkedIn
+
+            </a>
+
+
+            <a href="https://devendranagpure13.github.io/certifications/"
+               target="_blank"
+               class="nav-button certification-button">
+
+                Certifications
+
+            </a>
+
+        </div>
 
     </div>
 
@@ -1634,6 +1669,29 @@ Aluminum alloys like AA5083 are great for cars and boats; light, strong, corrosi
      ===================================================== -->
 
 <footer>
+
+    <p class="footer-connect">
+        Connect
+    </p>
+
+    <div class="footer-links">
+
+        <a href="https://www.linkedin.com/in/devendranagpure/"
+           target="_blank">
+
+            LinkedIn
+
+        </a>
+
+
+        <a href="https://devendranagpure13.github.io/certifications/"
+           target="_blank">
+
+            Certifications
+
+        </a>
+
+    </div>
 
     <p>
         © 2026 Devendra Nagpure
